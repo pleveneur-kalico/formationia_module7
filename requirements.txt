@@ -1,0 +1,27 @@
+# MaintenancePro M7 — Dépendances
+# Installer avec : pip install -r requirements.txt
+
+# Données
+pandas>=2.0
+numpy>=1.24
+
+# Visualisation
+matplotlib>=3.7
+seaborn>=0.12
+missingno>=0.5
+
+# Machine Learning
+scikit-learn>=1.3
+xgboost>=2.0
+imbalanced-learn>=0.11
+
+# MLOps
+mlflow>=2.8
+optuna>=3.5
+
+# Explicabilité
+shap>=0.44
+
+# Notebook
+jupyter>=1.0
+ipykernel>=6.0
