@@ -29,3 +29,8 @@ Thumbs.db
 
 # Environment
 .env
+
+# Fichiers de tracking interne
+AGENTS.md
+PLAN_brief1_module7.md
+verif_brief1_module7.md
